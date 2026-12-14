@@ -20,7 +20,7 @@ lockfile = true
 # above), so read the diff of those PRs like any other.
 [tools]
 python = "3.15.2"
-uv = "0.13.10"
+uv = "0.13.13"
 # Used by `mise run audit`; must match `version:` in the workflow's
 # zizmor job. Renovate bumps both (mise manager here, github-actions
 # manager there); check that they still match when reviewing its PR.
@@ -29,7 +29,7 @@ zizmor = "1.33.1"
 # `run:` blocks in workflows, and silently skips that half if shellcheck
 # is missing, so it is pinned here too rather than left to the host.
 actionlint = "1.7.12"
-shellcheck = "0.11.0"
+shellcheck = "0.12.0"
 # Used by `mise run vuln`. Unlike zizmor there is no second version to
 # keep in step: the CI job runs `mise run vuln` through mise-action, so
 # this pin is the single source of truth for local and CI alike.
